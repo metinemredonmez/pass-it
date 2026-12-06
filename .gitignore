@@ -1,0 +1,19 @@
+# Sırlar
+.env
+.env.*
+!.env.example
+
+# Bağımlılıklar ve çıktılar
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+__pycache__/
+.venv/
+
+# Sistem
+.DS_Store
+
+# docs/Kapsam-ve-Mimari.pdf ile aynı dosyanın kökteki kopyası
+/Agent-Native Gorev Platformu - Kapsam ve Mimari.pdf
