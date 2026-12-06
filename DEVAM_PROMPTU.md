@@ -6,7 +6,8 @@
 - Dünya örnekleri incelendi; admin teması olarak Ingot UI Loopo seçildi.
 - Masaüstündeki projelerin kök dosyalarına bakılarak yığın mevcut projelerle hizalandı.
 - İsim seçilmedi. `.app` kontrolünün sonucu `docs/00-isim-ve-domain.md` içinde: denenen tek kelimelik adların hepsi dolu.
-- Kod yok, depo başlatılmadı (`git init` yapılmadı).
+- Kod yok. Depo başlatıldı ve https://github.com/metinemredonmez/pass-it adresine pushlandı (public, Emre'nin kararı).
+- MVP önerisi yazıldı: `docs/14-mvp.md`. Dört parça (backend, AI servisi, web, admin); **mobile dokunulmuyor**. Diller: TypeScript + Python (yalnızca AI servisi).
 
 ## Emre'den beklenen kararlar
 
@@ -15,6 +16,8 @@
 3. `docs/13-kararlar.md` içindeki diğer varsayılanlar (Tauri, önce birey ve küçük ekip, kredi bazlı gelir modeli, iyzico).
 
 ## Sıradaki iş: F0 (1 hafta)
+
+Kapsam `docs/14-mvp.md` ile daraltıldı; F0 oradaki yapım sırasının 1. adımıdır.
 
 1. Monorepo iskeleti (pnpm + Turborepo), `apps/*`, `services/*`, `packages/*`.
 2. `services/core-api`: NestJS + Prisma şeması (`docs/05-veri-modeli.md`), Swagger `/docs`, sağlık ucu.

@@ -22,6 +22,7 @@ Dünya standardında bir yapılacaklar uygulaması; farkı agent'ların görev a
 | [docs/11-yol-haritasi.md](docs/11-yol-haritasi.md) | Fazlar ve kabul ölçütleri |
 | [docs/12-mevcut-projeler.md](docs/12-mevcut-projeler.md) | Masaüstündeki projelerden yeniden kullanım |
 | [docs/13-kararlar.md](docs/13-kararlar.md) | Onay bekleyen kararlar |
+| [docs/14-mvp.md](docs/14-mvp.md) | MVP: backend, AI servisi, web, admin; diller ve kapsam |
 | [docs/Kapsam-ve-Mimari.pdf](docs/Kapsam-ve-Mimari.pdf) | Aynı içeriğin PDF hali |
 
 ## Planlanan yapı
@@ -29,8 +30,8 @@ Dünya standardında bir yapılacaklar uygulaması; farkı agent'ların görev a
 ```
 apps/web        Kullanıcı uygulaması (React + Vite)
 apps/admin      Yönetim paneli (Next.js + BFF + Loopo)
-apps/desktop    Tauri 2 (F2)
-apps/mobile     Expo (F3)
+apps/desktop    Tauri 2 (F2, MVP'de yok)
+apps/mobile     Expo (F3, MVP'de yok)
 services/core-api   NestJS + Prisma + PostgreSQL + Redis
 services/ai         FastAPI + worker, MCP sunucusu
 services/notify     BullMQ worker: e-posta, push, webhook
