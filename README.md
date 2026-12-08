@@ -1,4 +1,6 @@
-# Agent-native görev platformu (isim bekliyor)
+# Passit
+
+Agent-native görev platformu: işi agent'a paslarsın ("pass it").
 
 Dünya standardında bir yapılacaklar uygulaması; farkı agent'ların görev alabilen aktörler olması. Kullanıcı görevi agent'a devreder, agent çalışır, takılırsa sorar, dış etkili her adımı onaya sunar.
 
@@ -8,7 +10,7 @@ Dünya standardında bir yapılacaklar uygulaması; farkı agent'ların görev a
 
 | Dosya | İçerik |
 |---|---|
-| [docs/00-isim-ve-domain.md](docs/00-isim-ve-domain.md) | İsim adayları ve `.app` kontrolü |
+| [docs/00-isim-ve-domain.md](docs/00-isim-ve-domain.md) | İsim (Passit) ve `.app` kontrolü |
 | [docs/01-ozet.md](docs/01-ozet.md) | Ürün özeti, ilkeler, teslim edilecek yüzeyler |
 | [docs/02-dunya-ornekleri.md](docs/02-dunya-ornekleri.md) | Todoist, Things, TickTick, Linear, Sunsama, Motion, Akiflow, Notion: neyi alıyoruz |
 | [docs/03-ozellikler.md](docs/03-ozellikler.md) | Fazlı tam özellik listesi (F1, F2, F3) |

@@ -5,13 +5,13 @@
 - Kapsam ve mimari taslağı v0.1 yazıldı (`docs/01` - `docs/13`, PDF dahil).
 - Dünya örnekleri incelendi; admin teması olarak Ingot UI Loopo seçildi.
 - Masaüstündeki projelerin kök dosyalarına bakılarak yığın mevcut projelerle hizalandı.
-- İsim seçilmedi. `.app` kontrolünün sonucu `docs/00-isim-ve-domain.md` içinde: denenen tek kelimelik adların hepsi dolu.
+- İsim: **Passit** (depo `pass-it`, paket kapsamı `@passit/*`). `passit.app` kayıt firmasında henüz doğrulanmadı.
 - Kod yok. Depo başlatıldı ve https://github.com/metinemredonmez/pass-it adresine pushlandı (public, Emre'nin kararı).
 - MVP önerisi yazıldı: `docs/14-mvp.md`. Dört parça (backend, AI servisi, web, admin); **mobile dokunulmuyor**. Diller: TypeScript + Python (yalnızca AI servisi).
 
 ## Emre'den beklenen kararlar
 
-1. **İsim.** İngilizce, basit, `.app`.
+1. ~~İsim~~: Passit seçildi.
 2. **Ticket platformuyla ilişki.** Ayrı ürün mü (öneri), yoksa görev motoru `~/Desktop/jira` altındaki ticket ve iş emri platformunun ortak çekirdeği mi? İkincisi veri modelini değiştirir.
 3. `docs/13-kararlar.md` içindeki diğer varsayılanlar (Tauri, önce birey ve küçük ekip, kredi bazlı gelir modeli, iyzico).
 

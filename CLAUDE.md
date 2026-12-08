@@ -1,4 +1,4 @@
-# Agent-native görev platformu
+# Passit: agent-native görev platformu
 
 Agent'lara görev devredilebilen yapılacaklar uygulaması. Şu an yalnızca belgeler var; kod yazılmadı. Kullanıcıya her zaman Türkçe ve kısa yaz.
 

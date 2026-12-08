@@ -1,6 +1,6 @@
 # 14 · MVP: dört parça, diller ve kapsam
 
-Durum: **öneri, onay bekliyor** (2026-12-06). Çalışma adı Passit, depo `pass-it`.
+Durum: **öneri, onay bekliyor** (2026-12-06). Ürün adı Passit, depo `pass-it`.
 
 MVP, F1'in (yaklaşık 10 hafta) uçtan uca çalışan en küçük dilimidir. Tek bir akışı kanıtlar:
 

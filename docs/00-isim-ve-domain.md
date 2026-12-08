@@ -1,6 +1,13 @@
 # 00 · İsim ve alan adı
 
-Durum: **isim henüz seçilmedi.** Kural: İngilizce, basit, `.app` uzantılı.
+Durum: **isim seçildi: Passit** ("pass it": işi agent'a paslarsın). Kural: İngilizce, basit, `.app` uzantılı.
+
+| Kullanım | Değer |
+|---|---|
+| Ürün adı | Passit |
+| Depo | `pass-it` |
+| Paket kapsamı | `@passit/*` |
+| Alan adı | `passit.app` (kayıt firmasında doğrulanacak) |
 
 ## .app kontrolü (6 Aralık 2026)
 
@@ -24,4 +31,4 @@ Yöntem: alan adları tek tek açıldı. Bu, sitenin kullanımda olup olmadığ�
 
 - Tek kelimelik yaygın İngilizce adların `.app` alan adları dolu.
 - Seçenekler: (1) handoff.app'i satın almak, (2) yanıt vermeyen adaylardan birini kayıt firmasında doğrulayıp almak, (3) iki kelimelik ya da uydurma bir ad bulmak.
-- İsim seçilince depo adı, paket kapsamı (`@isim/*`), uygulama kimlikleri ve e-posta alan adı buna göre verilir.
+- Depo adı, paket kapsamı (`@passit/*`), uygulama kimlikleri ve e-posta alan adı Passit'e göre verilir.
