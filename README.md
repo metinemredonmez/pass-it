@@ -6,6 +6,18 @@ Dünya standardında bir yapılacaklar uygulaması; farkı agent'ların görev a
 
 **Durum (2026-12-06):** kapsam ve mimari taslağı v0.1 hazır. Kod yok. Açık kararlar `docs/13-kararlar.md` içinde.
 
+## Kurulum
+
+Projenin aslı GitHub'dadır; lokal klasör geçici kopyadır.
+
+```bash
+gh repo clone metinemredonmez/pass-it
+```
+
+Şu an yalnızca belgeler var: kurulacak bağımlılık, çalıştırılacak build ya da test yok ve `.env` gerekmiyor. Kod yazılmaya başlanınca kurulum adımları buraya, değişken adları `.env.example` dosyasına eklenir.
+
+Devam etmek için klasörü Claude Code'da aç ve önce `DEVAM_PROMPTU.md` dosyasını okut.
+
 ## Belgeler
 
 | Dosya | İçerik |

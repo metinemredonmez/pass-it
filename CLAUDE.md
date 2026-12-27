@@ -25,3 +25,14 @@ NestJS 11 + Prisma + PostgreSQL, Redis + BullMQ, FastAPI (AI), Next.js + BFF (ad
 ## Güvenlik
 
 Güvenlikle ilgili her işte `guvenlik` skill'ini kullan. Sırlar yalnızca `.env`'de. Yeni admin ucunda rol koruması zorunlu. Her fazın sonunda Codex denetim turu; P0 kapanmadan yayın yok.
+
+## GitHub çalışma kuralları
+
+- Projenin aslı GitHub'dadır (https://github.com/metinemredonmez/pass-it), lokal klasör geçici kopyadır.
+- Yeni çekildiyse README'ye göre kur, eksik .env ve sertifikaların adını söyle, değerini sohbete yazdırma.
+- İşe `git fetch` ile başla, güncel main'den ayrı branch aç.
+- Bitince test ve build, commit, push, PR. Hepsi geçerse main'e merge et. Kalırsa merge etme, kullanıcıya söyle.
+- Yarım kalan işi de ayrı branch'e pushla. Oturum sonunda pushlanmamış iş bırakma.
+- Yeni PDF ve dokümanları da pushla. Sırları asla commitleme.
+- Force push yok. Lokal klasörü sadece kullanıcı siler.
+- Kullanıcı "silme kontrolü" derse: GitHub'da olmayan bir şey var mı bak, SİLEBİLİRSİN veya SİLME: sebep yaz.
