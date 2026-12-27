@@ -3,6 +3,21 @@
 .env.*
 !.env.example
 
+# Anahtar, sertifika, keystore
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+
+# Yerel veritabanı
+*.sqlite
+*.sqlite3
+*.db
+
 # Bağımlılıklar ve çıktılar
 node_modules/
 dist/
@@ -14,6 +29,3 @@ __pycache__/
 
 # Sistem
 .DS_Store
-
-# docs/Kapsam-ve-Mimari.pdf ile aynı dosyanın kökteki kopyası
-/Agent-Native Gorev Platformu - Kapsam ve Mimari.pdf
